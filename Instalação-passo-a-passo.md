@@ -5,6 +5,8 @@ Para que o sistema funcione corretamente, é preciso instalar algumas dependênc
 * npm install
 ### Flask
 * necessário ter o python instalado na maquina
+* ter tambem o Postgres e o PgAdmin instalado em sua maquina
+
 * pip install flask
 * pip install flask_sqlalchemy
 * pip install flask_cors
